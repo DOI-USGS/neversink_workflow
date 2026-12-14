@@ -57,7 +57,7 @@ def load_json(jsonfile):
 def load_yaml(yml_file):
     """Load yaml file into a dictionary."""
     with open(yml_file) as src:
-        cfg = yaml.load(src, Loader=yaml.Loader)
+        cfg = yaml.safe_load(src)
     return cfg
 
 

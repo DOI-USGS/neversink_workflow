@@ -38,8 +38,8 @@ class Nwis:
                  }
     default_error = 0.50
 
-    urlbase = 'http://nwis.waterdata.usgs.gov/usa/nwis/'
-    urlbase_iv = 'http://waterservices.usgs.gov/nwis/site/?format=rdb&bBox='
+    urlbase = 'https://nwis.waterdata.usgs.gov/usa/nwis/'
+    urlbase_iv = 'https://waterservices.usgs.gov/nwis/site/?format=rdb&bBox='
     dtypes_dict = {'dv': 'dv?referred_module=sw&site_tp_cd=ST&',
                    'daily_values': 'dv?referred_module=sw&site_tp_cd=ST&',
                    'field_measurements': 'measurements?',
@@ -277,7 +277,7 @@ class Nwis:
         #station_IDs = ','.join(['0{}'.format(int(str(s))) for s in station_IDs])
         station_IDs = ','.join([Nwis.correct_stationID(s) for s in station_IDs])
 
-        url = 'http://waterservices.usgs.gov/nwis/dv/?format=rdb'
+        url = 'https://waterservices.usgs.gov/nwis/dv/?format=rdb'
 
         url += '&sites={}'.format(station_IDs)
         url += '&startDT={}'.format(start_date)
@@ -326,7 +326,7 @@ class Nwis:
         #station_IDs = ','.join(['0{}'.format(int(str(s))) for s in station_IDs])
         station_IDs = ','.join([Nwis.correct_stationID(s) for s in station_IDs])
 
-        url = 'http://waterservices.usgs.gov/nwis/iv/?format=rdb'
+        url = 'https://waterservices.usgs.gov/nwis/iv/?format=rdb'
 
         url += '&sites={}'.format(station_IDs)
         url += '&startDT={}'.format(start_date)
@@ -352,7 +352,7 @@ class Nwis:
         """
         station_ID = Nwis.correct_stationID(station_ID)
 
-        url =  'http://nwis.waterdata.usgs.gov/nwis/{}?site_no={}&agency_cd=USGS&format=rdb'\
+        url =  'https://nwis.waterdata.usgs.gov/nwis/{}?site_no={}&agency_cd=USGS&format=rdb'\
                 .format(txt, station_ID)
         print('{}'.format(url))
         return url

@@ -44,7 +44,7 @@ The [Jupyter Notebook App](https://jupyter-notebook-beginner-guide.readthedocs.i
 PEST++ and MODFLOW 6 executables are required to run the model locally and must be copied into each run directory or, alternatively, added to the system path. Executables for Windows, Mac, and Linux can be downloaded from these links: 
 * [MODFLOW 6 (`mf6`) and MODPATH 7 (`mp7`)](https://github.com/MODFLOW-USGS/executables)
 * [PEST++ (`pestpp-ies` and `pestpp-sen`)](https://github.com/usgs/pestpp/releases)
-Current versions are also included in `bin.zip`. 
+Versions matching those used for the article and report are also included in the `bin` subdirectory (see below for how to verify them). 
 
 # Using this workflow 
 This repository is designed so that there are multiple paths a user can take though the model and the workflow. Depending on the user's objectives and level of interest, the model and workflow from the journal article and USGS report can be accessed and used in the following ways:
@@ -96,7 +96,9 @@ Each of the following directories can be uncompressed from a zip archive file wi
 Executable files for running the models: 
  * MODFLOW 6 version 6.2.1
  * MODPATH 7 version 7.2001
- * PEST++ version 5.0.10
+ * PEST++ version 5.0.11
+
+The SHA-256 checksum of every executable is recorded in `bin/SHA256SUMS`. To verify the copies in this repository (Mac/Linux), run `cd bin && shasum -a 256 -c SHA256SUMS`. The corresponding source trees are in `source/`; to obtain independently distributed builds, use the upstream release pages linked above. Versions of all bundled third-party code are listed in `python_packages_static/PROVENANCE.md`.
 
 
 ## /figures
