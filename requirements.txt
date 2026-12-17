@@ -1,0 +1,8 @@
+# Informational manifest so software-composition-analysis tools can see the
+# pinned scientific stack. The authoritative environment definition is
+# environment.yml (conda). These pins are intentional: the repository
+# reproduces a published analysis. Vendored packages are listed in
+# python_packages_static/PROVENANCE.md.
+matplotlib==3.4.2
+numpy==1.21.0
+pandas==1.2.5
